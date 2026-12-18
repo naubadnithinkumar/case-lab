@@ -6,7 +6,9 @@ export function SceneBackdrop({scene}:{scene:Scene}){
 }
 export function SceneVignette({scene}:{scene:Scene}){return <div className="composition-vignette" style={{boxShadow:'inset 0 0 '+(scene.vignette??0)*1.25+'px '+(scene.vignette??0)*.2+'px rgba(0,0,0,.9)'}}/>}
 export function Sprite({object,scene}:{object:SceneObject;scene:Scene}){
- return object.sprite?<img draggable={false} className="object-sprite" src={object.sprite} alt="" style={{transform:object.flipX?'scaleX(-1)':'none',opacity:(object.opacity??100)/100,filter:lightingFilter(scene)}}/>:null;
+ const surfaceDecal=object.sprite&&/\/(blood-smear\.png|mud-trail\.webp|shoeprint\.webp)$/.test(object.sprite);
+ const contactShadow=object.sprite&&!surfaceDecal?' drop-shadow(1px 2px 2px rgba(0,0,0,.38))':'';
+ return object.sprite?<img draggable={false} className="object-sprite" src={object.sprite} alt="" style={{transform:object.flipX?'scaleX(-1)':'none',opacity:(object.opacity??100)/100,filter:lightingFilter(scene)+contactShadow}}/>:null;
 }
 export function PlayerScene({scene,collected,onOpen,onNavigate,Icon,showMarkers=true}:{scene:Scene;collected:string[];onOpen:(o:SceneObject)=>void;onNavigate:(id:string)=>void;Icon:any;showMarkers?:boolean}){
  return <div className="location-image composed-scene"><SceneBackdrop scene={scene}/>{scene.objects.map((o,i)=>{

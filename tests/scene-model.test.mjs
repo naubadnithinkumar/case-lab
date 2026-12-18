@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {assets,makeObject,cloneObject,reorderLayers,allEvidence,behaviorOf,caseIssues,starterFurniture,transformOf} from '../src/scene-model.ts';
+import {assets,makeObject,cloneObject,reorderLayers,allEvidence,behaviorOf,caseIssues,starterFurniture,transformOf,scenePresets,makePresetScene,upgradeReplacedProps} from '../src/scene-model.ts';
 const laptop=()=>makeObject(assets.find(a=>a.id==='laptop'),50,50);
 const makeCase=(objects)=>({id:'test',title:'Test case',description:'',location:'',difficulty:'Easy',duration:'5 min',published:false,solution:'s',answer:'',suspects:[{id:'s',name:'Suspect',role:'',statement:''}],scenes:[{id:'room',name:'Room',subtitle:'',image:'',objects},{id:'next',name:'Next room',subtitle:'',image:'',objects:[]}],requiredProof:[]});
 test('backward-compatible legacy objects default to evidence',()=>{let o=laptop();delete o.behavior;delete o.width;assert.equal(behaviorOf(o),'clue');assert.equal(transformOf(o).width,15);assert.equal(allEvidence(makeCase([o])).length,1)});
@@ -10,3 +10,26 @@ test('layer ordering is stable and immutable',()=>{let a=laptop(),b=laptop(),c=l
 test('case validation rejects missing exits, invalid dependencies, hidden required evidence and cycles',()=>{let a=laptop(),b=laptop(),exit=makeObject(assets.find(a=>a.id==='exit'),90,40);let c=makeCase([a,b,exit]);a.requires=b.evidence.id;b.requires=a.evidence.id;c.requiredProof=['missing'];let issues=caseIssues(c);assert(issues.some(x=>x.includes('destination')));assert(issues.some(x=>x.includes('circular')));assert(issues.some(x=>x.includes('required solution')));});
 test('valid scene with a linked exit and a clue can publish',()=>{let a=laptop(),exit=makeObject(assets.find(a=>a.id==='exit'),90,40);exit.destination='next';assert.deepEqual(caseIssues(makeCase([a,exit])),[]);});
 test('furnished starter room is reusable and has five decorative layers',()=>{const objects=starterFurniture();assert.equal(objects.length,5);assert.equal(allEvidence(makeCase(objects)).length,0);assert.equal(new Set(objects.map(o=>o.id)).size,5);assert(objects.every(o=>o.sprite));});
+test('scene presets create independent, playable clues when added repeatedly',()=>{
+ const scenes=[...scenePresets.map(p=>makePresetScene(p.id)),makePresetScene(scenePresets[0].id)];
+ const objects=scenes.flatMap(s=>s.objects);
+ const clues=objects.filter(o=>behaviorOf(o)==='clue');
+ assert.equal(scenePresets.length,11);
+ assert.equal(new Set(scenes.map(s=>s.id)).size,scenes.length);
+ assert.equal(new Set(objects.map(o=>o.id)).size,objects.length);
+ assert.equal(new Set(clues.map(o=>o.evidence.id)).size,clues.length);
+ assert(clues.every(o=>o.sprite&&o.description!=='Describe what the player sees.'&&o.evidence.detail!=='Add a clue or information the player can discover.'));
+ assert.deepEqual(caseIssues({...makeCase([]),scenes}),[]);
+});
+test('saved scenes upgrade replaced sprites and retain custom size adjustments',()=>{
+ const cap=makeObject(assets.find(a=>a.id==='baseball-cap'),45,70);
+ cap.sprite='/assets/props/baseball-cap.webp';cap.height=30;
+ const shoeprint=makeObject(assets.find(a=>a.id==='mud-trail'),65,80);
+ shoeprint.sprite='/assets/props/shoeprint.webp';
+ const original=makeCase([cap,shoeprint]);
+ const upgraded=upgradeReplacedProps([original])[0];
+ assert.equal(upgraded.scenes[0].objects[0].sprite,'/assets/props/baseball-cap.png');
+ assert.ok(upgraded.scenes[0].objects[0].height>20,'new image proportions are applied');
+ assert.equal(upgraded.scenes[0].objects[1].sprite,'/assets/props/shoeprint.webp','old clue remains visible in existing cases');
+ assert.equal(cap.sprite,'/assets/props/baseball-cap.webp','saved data is not mutated in place');
+});

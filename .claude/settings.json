@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "engineering@anthropic-plugin-directory": true,
+    "render@anthropic-plugin-directory": true
+  }
+}

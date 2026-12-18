@@ -1,0 +1,130 @@
+{
+  "wallet": {
+    "width": 568,
+    "height": 360
+  },
+  "water-bottle": {
+    "width": 252,
+    "height": 568
+  },
+  "broken-spectacles": {
+    "width": 569,
+    "height": 391
+  },
+  "key-ring": {
+    "width": 562,
+    "height": 357
+  },
+  "wristwatch": {
+    "width": 569,
+    "height": 567
+  },
+  "sunglasses": {
+    "width": 568,
+    "height": 331
+  },
+  "handbag": {
+    "width": 464,
+    "height": 569
+  },
+  "briefcase": {
+    "width": 568,
+    "height": 391
+  },
+  "id-badge": {
+    "width": 569,
+    "height": 466
+  },
+  "glove": {
+    "width": 568,
+    "height": 477
+  },
+  "coffee-mug": {
+    "width": 546,
+    "height": 568
+  },
+  "drinking-glass": {
+    "width": 384,
+    "height": 569
+  },
+  "bottle-cap": {
+    "width": 568,
+    "height": 458
+  },
+  "thermos": {
+    "width": 260,
+    "height": 569
+  },
+  "flashlight": {
+    "width": 568,
+    "height": 337
+  },
+  "tissue-box": {
+    "width": 568,
+    "height": 476
+  },
+  "crumpled-note": {
+    "width": 568,
+    "height": 353
+  },
+  "open-envelope": {
+    "width": 562,
+    "height": 361
+  },
+  "newspaper": {
+    "width": 568,
+    "height": 331
+  },
+  "receipt": {
+    "width": 568,
+    "height": 456
+  },
+  "scattered-papers": {
+    "width": 568,
+    "height": 329
+  },
+  "torn-photograph": {
+    "width": 568,
+    "height": 329
+  },
+  "pen": {
+    "width": 568,
+    "height": 232
+  },
+  "usb-drive": {
+    "width": 568,
+    "height": 292
+  },
+  "spent-casing": {
+    "width": 569,
+    "height": 361
+  },
+  "broken-glass": {
+    "width": 568,
+    "height": 357
+  },
+  "mud-trail": {
+    "width": 569,
+    "height": 340
+  },
+  "overturned-wastebasket": {
+    "width": 568,
+    "height": 363
+  },
+  "evidence-marker": {
+    "width": 568,
+    "height": 544
+  },
+  "evidence-bag": {
+    "width": 568,
+    "height": 396
+  },
+  "fingerprint-brush": {
+    "width": 568,
+    "height": 271
+  },
+  "measuring-ruler": {
+    "width": 568,
+    "height": 249
+  }
+}
