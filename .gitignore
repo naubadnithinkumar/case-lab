@@ -4,3 +4,5 @@ dist/
 .openai/
 .env*
 !.env.example
+.mcp.json
+.vscode/mcp.json

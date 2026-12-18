@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: case-lab
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    # Deploy only after GitHub Actions checks pass on main
+    autoDeployTrigger: checksPass
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
