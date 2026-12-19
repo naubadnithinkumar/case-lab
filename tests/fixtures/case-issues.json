@@ -1,0 +1,49 @@
+[
+  {
+    "name": "valid case has no issues",
+    "case": {"title": "T", "suspects": [{"id": "s"}], "solution": "s", "requiredProof": ["e1"],
+      "scenes": [{"id": "a", "name": "A", "objects": [{"id": "o1", "name": "Note", "evidence": {"id": "e1"}}]}]},
+    "issues": []
+  },
+  {
+    "name": "empty case reports every basic issue",
+    "case": {"title": " ", "suspects": [], "solution": "", "scenes": []},
+    "issues": ["Give the case a title.", "Add a location.", "Add at least one visible evidence clue.", "Choose a responsible person in Solution."]
+  },
+  {
+    "name": "exit needs a different destination",
+    "case": {"title": "T", "suspects": [{"id": "s"}], "solution": "s",
+      "scenes": [{"id": "a", "name": "A", "objects": [
+        {"id": "o1", "name": "Note", "evidence": {"id": "e1"}},
+        {"id": "o2", "name": "Door", "behavior": "exit", "destination": "a", "evidence": {"id": "e2"}}]}]},
+    "issues": ["A: Door needs a different destination."]
+  },
+  {
+    "name": "locked clue needs a password",
+    "case": {"title": "T", "suspects": [{"id": "s"}], "solution": "s",
+      "scenes": [{"id": "a", "name": "A", "objects": [{"id": "o1", "name": "Safe", "locked": true, "password": "  ", "evidence": {"id": "e1"}}]}]},
+    "issues": ["A: Safe needs a password."]
+  },
+  {
+    "name": "requirement on an unavailable clue",
+    "case": {"title": "T", "suspects": [{"id": "s"}], "solution": "s",
+      "scenes": [{"id": "a", "name": "A", "objects": [{"id": "o1", "name": "Note", "requires": "missing", "evidence": {"id": "e1"}}]}]},
+    "issues": ["A: Note requires an unavailable clue."]
+  },
+  {
+    "name": "circular requirements",
+    "case": {"title": "T", "suspects": [{"id": "s"}], "solution": "s",
+      "scenes": [{"id": "a", "name": "A", "objects": [
+        {"id": "o1", "name": "One", "requires": "e2", "evidence": {"id": "e1"}},
+        {"id": "o2", "name": "Two", "requires": "e1", "evidence": {"id": "e2"}}]}]},
+    "issues": ["A: One has circular evidence requirements.", "A: Two has circular evidence requirements."]
+  },
+  {
+    "name": "required proof that is hidden",
+    "case": {"title": "T", "suspects": [{"id": "s"}], "solution": "s", "requiredProof": ["e2"],
+      "scenes": [{"id": "a", "name": "A", "objects": [
+        {"id": "o1", "name": "One", "evidence": {"id": "e1"}},
+        {"id": "o2", "name": "Two", "hidden": true, "evidence": {"id": "e2"}}]}]},
+    "issues": ["A required solution clue is hidden, removed or no longer interactive."]
+  }
+]

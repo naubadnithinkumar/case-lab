@@ -1,0 +1,244 @@
+[
+ {
+  "id": "missing-analyst",
+  "title": "The Missing Analyst",
+  "description": "A financial analyst has vanished. Her apartment is undisturbed, but an unfinished report and a series of cryptic messages suggest something more deliberate. Follow the digital trail to find out what happened.",
+  "location": "Brooklyn, New York",
+  "difficulty": "Moderate",
+  "duration": "20–30 min",
+  "published": true,
+  "scenes": [
+   {
+    "id": "apartment",
+    "name": "Apartment 07",
+    "subtitle": "Maya Chen’s residence",
+    "image": "/assets/apartment.webp",
+    "objects": [
+     {
+      "id": "notebook",
+      "type": "notebook",
+      "name": "Field notebook",
+      "x": 29,
+      "y": 66,
+      "description": "A worn notebook with several pages torn out.",
+      "evidence": {
+       "id": "note",
+       "title": "Notebook entry",
+       "detail": "“The audit archive is locked. Use the four-digit year I joined: 2019.”",
+       "category": "Document",
+       "time": "17:40"
+      },
+      "locked": false,
+      "password": "",
+      "requires": ""
+     },
+     {
+      "id": "laptop",
+      "type": "laptop",
+      "name": "Maya’s laptop",
+      "x": 54,
+      "y": 55,
+      "description": "The laptop is locked. A light is still blinking on its side.",
+      "evidence": {
+       "id": "mail",
+       "title": "Unsent audit report",
+       "detail": "The audit report names Victor Hale as the person who altered the records. Maya planned to meet him at the archive.",
+       "category": "Email",
+       "time": "18:12"
+      },
+      "locked": true,
+      "password": "2019",
+      "requires": ""
+     },
+     {
+      "id": "phone",
+      "type": "phone",
+      "name": "Mobile phone",
+      "x": 72,
+      "y": 69,
+      "description": "A phone left on silent. There is one unread conversation.",
+      "evidence": {
+       "id": "chat",
+       "title": "Message from Victor",
+       "detail": "“Meet me at the archive. Bring the original ledger. Don’t tell the board.”",
+       "category": "Message",
+       "time": "18:20"
+      },
+      "locked": false,
+      "password": "",
+      "requires": ""
+     },
+     {
+      "id": "camera",
+      "type": "camera",
+      "name": "Security printout",
+      "x": 76,
+      "y": 61,
+      "description": "A building camera recording accessible from the apartment.",
+      "evidence": {
+       "id": "footage",
+       "title": "Lobby footage",
+       "detail": "The recording confirms Maya left voluntarily with a folder of documents.",
+       "category": "Video",
+       "time": "18:45"
+      },
+      "locked": false,
+      "password": "",
+      "requires": ""
+     }
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "Records archive",
+    "subtitle": "North Annex • corporate records",
+    "image": "/assets/archive.webp",
+    "objects": [
+     {
+      "id": "ledger",
+      "type": "document",
+      "name": "Original ledger",
+      "x": 37,
+      "y": 72,
+      "description": "An original ledger, preserved in the archive.",
+      "evidence": {
+       "id": "ledger",
+       "title": "Original ledger",
+       "detail": "The original ledger contradicts the altered audit report. Victor approved the change.",
+       "category": "Document",
+       "time": "19:04"
+      },
+      "locked": false,
+      "password": "",
+      "requires": "mail"
+     },
+     {
+      "id": "badge",
+      "type": "key",
+      "name": "Visitor log",
+      "x": 58,
+      "y": 73,
+      "description": "A handwritten visitor log is attached to a filing cabinet.",
+      "evidence": {
+       "id": "visitors",
+       "title": "Visitor log",
+       "detail": "Victor and Maya both signed in. Maya signed out alone.",
+       "category": "Record",
+       "time": "19:21"
+      },
+      "locked": false,
+      "password": "",
+      "requires": ""
+     }
+    ]
+   }
+  ],
+  "suspects": [
+   {
+    "id": "victor",
+    "name": "Victor Hale",
+    "role": "Finance director",
+    "statement": "“I had no reason to access the archive that evening.”"
+   },
+   {
+    "id": "ella",
+    "name": "Ella Brooks",
+    "role": "Research colleague",
+    "statement": "“Maya told me she had found something in the audit.”"
+   },
+   {
+    "id": "jonah",
+    "name": "Jonah Reed",
+    "role": "Building manager",
+    "statement": "“I saw Maya leave, carrying a folder.”"
+   }
+  ],
+  "solution": "victor",
+  "requiredProof": [
+   "mail",
+   "chat"
+  ],
+  "answer": "Victor Hale falsified financial records and arranged a meeting with Maya. The collected audit report and messages connect him to the altered ledger. Maya left voluntarily and her whereabouts remain unresolved."
+ },
+ {
+  "id": "silent-frequency",
+  "title": "The Silent Frequency",
+  "description": "A cryptic transmission from an abandoned radio station becomes the key to a missing recording. Examine the devices, recover its source, and uncover the truth.",
+  "location": "North Harbor",
+  "difficulty": "Easy",
+  "duration": "10–15 min",
+  "published": true,
+  "scenes": [
+   {
+    "id": "apartment",
+    "name": "Broadcast archive",
+    "subtitle": "Station records room",
+    "image": "/assets/archive.webp",
+    "objects": [
+     {
+      "id": "radio-note",
+      "type": "notebook",
+      "name": "Operator log",
+      "x": 37,
+      "y": 72,
+      "description": "The transmission log has a highlighted entry.",
+      "evidence": {
+       "id": "radio-log",
+       "title": "Operator log",
+       "detail": "The broadcast was deliberately rescheduled by Victor.",
+       "category": "Document",
+       "time": "09:15"
+      },
+      "locked": false,
+      "password": "",
+      "requires": ""
+     },
+     {
+      "id": "radio-audio",
+      "type": "audio",
+      "name": "Archived recording",
+      "x": 58,
+      "y": 72,
+      "description": "An unusual recording appears in the collection.",
+      "evidence": {
+       "id": "radio-audio",
+       "title": "Recovered audio",
+       "detail": "Victor confirms moving the broadcast recording to another archive.",
+       "category": "Audio",
+       "time": "09:20"
+      },
+      "locked": false,
+      "password": "",
+      "requires": ""
+     }
+    ]
+   }
+  ],
+  "suspects": [
+   {
+    "id": "victor",
+    "name": "Victor Hale",
+    "role": "Finance director",
+    "statement": "“I had no reason to access the archive that evening.”"
+   },
+   {
+    "id": "ella",
+    "name": "Ella Brooks",
+    "role": "Research colleague",
+    "statement": "“Maya told me she had found something in the audit.”"
+   },
+   {
+    "id": "jonah",
+    "name": "Jonah Reed",
+    "role": "Building manager",
+    "statement": "“I saw Maya leave, carrying a folder.”"
+   }
+  ],
+  "solution": "victor",
+  "requiredProof": [
+   "radio-log",
+   "radio-audio"
+  ],
+  "answer": "Victor moved the recording and changed the broadcast schedule. The two records corroborate each other."
+ }
+]

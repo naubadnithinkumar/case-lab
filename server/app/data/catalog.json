@@ -1,0 +1,1799 @@
+{
+ "version": 1,
+ "scenes": [
+  {
+   "id": "apartment",
+   "name": "Apartment study",
+   "subtitle": "A resident's private study",
+   "image": "/assets/apartment.webp",
+   "mood": "Quiet residential study with a desk and personal items.",
+   "tags": [
+    "indoor",
+    "residential",
+    "personal",
+    "study"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 29,
+     "y": 66,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s2",
+     "x": 54,
+     "y": 55,
+     "zone": "back-centre"
+    },
+    {
+     "id": "s3",
+     "x": 72,
+     "y": 69,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s4",
+     "x": 76,
+     "y": 61,
+     "zone": "back-right"
+    },
+    {
+     "id": "s5",
+     "x": 40,
+     "y": 82,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s6",
+     "x": 60,
+     "y": 80,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s7",
+     "x": 86,
+     "y": 78,
+     "zone": "middle-right"
+    }
+   ]
+  },
+  {
+   "id": "archive",
+   "name": "Records archive",
+   "subtitle": "North Annex • corporate records",
+   "image": "/assets/archive.webp",
+   "mood": "Shelves and cabinets of records; paperwork and corporate crime.",
+   "tags": [
+    "indoor",
+    "office",
+    "records",
+    "documents"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 37,
+     "y": 72,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s2",
+     "x": 58,
+     "y": 73,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s3",
+     "x": 20,
+     "y": 78,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s4",
+     "x": 48,
+     "y": 84,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s5",
+     "x": 75,
+     "y": 78,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s6",
+     "x": 66,
+     "y": 66,
+     "zone": "middle-centre"
+    }
+   ]
+  },
+  {
+   "id": "empty-room",
+   "name": "Empty interrogation room",
+   "subtitle": "A bare room with a single table",
+   "image": "/assets/empty-room.webp",
+   "mood": "A bare, bright room; works for a staged or isolated scene.",
+   "tags": [
+    "indoor",
+    "bare",
+    "police"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 25,
+     "y": 70,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s2",
+     "x": 45,
+     "y": 76,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s3",
+     "x": 65,
+     "y": 72,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s4",
+     "x": 80,
+     "y": 80,
+     "zone": "front-right"
+    },
+    {
+     "id": "s5",
+     "x": 35,
+     "y": 86,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s6",
+     "x": 58,
+     "y": 86,
+     "zone": "front-centre"
+    }
+   ]
+  },
+  {
+   "id": "radio-control-room",
+   "name": "Radio control room",
+   "subtitle": "An after-hours broadcast desk",
+   "image": "/assets/radio-control-room.jpg",
+   "mood": "After-hours broadcast desk with equipment and recordings.",
+   "tags": [
+    "indoor",
+    "work",
+    "media",
+    "night"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 54,
+     "y": 52,
+     "zone": "back-centre"
+    },
+    {
+     "id": "s2",
+     "x": 58,
+     "y": 48,
+     "zone": "back-centre"
+    },
+    {
+     "id": "s3",
+     "x": 74,
+     "y": 78,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s4",
+     "x": 24,
+     "y": 66,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s5",
+     "x": 38,
+     "y": 78,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s6",
+     "x": 62,
+     "y": 80,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s7",
+     "x": 86,
+     "y": 70,
+     "zone": "middle-right"
+    }
+   ]
+  },
+  {
+   "id": "parking-garage",
+   "name": "Underground garage",
+   "subtitle": "The lower level after midnight",
+   "image": "/assets/parking-garage.jpg",
+   "mood": "Concrete underground garage after midnight.",
+   "tags": [
+    "indoor",
+    "public",
+    "night",
+    "vehicles"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 55,
+     "y": 75,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s2",
+     "x": 71,
+     "y": 79,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s3",
+     "x": 83,
+     "y": 87,
+     "zone": "front-right"
+    },
+    {
+     "id": "s4",
+     "x": 22,
+     "y": 72,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s5",
+     "x": 38,
+     "y": 80,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s6",
+     "x": 62,
+     "y": 86,
+     "zone": "front-centre"
+    }
+   ]
+  },
+  {
+   "id": "hotel-service-corridor",
+   "name": "Hotel service corridor",
+   "subtitle": "A quiet passage behind the guest rooms",
+   "image": "/assets/hotel-service-corridor.jpg",
+   "mood": "A quiet staff passage behind guest rooms.",
+   "tags": [
+    "indoor",
+    "hotel",
+    "night",
+    "staff"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 32,
+     "y": 64,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s2",
+     "x": 22,
+     "y": 68,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s3",
+     "x": 48,
+     "y": 72,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s4",
+     "x": 62,
+     "y": 78,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s5",
+     "x": 76,
+     "y": 82,
+     "zone": "front-right"
+    },
+    {
+     "id": "s6",
+     "x": 40,
+     "y": 86,
+     "zone": "front-centre"
+    }
+   ]
+  },
+  {
+   "id": "executive-office",
+   "name": "Executive office",
+   "subtitle": "A private workspace after closing",
+   "image": "/assets/executive-office.jpg",
+   "mood": "A private office after closing time.",
+   "tags": [
+    "indoor",
+    "office",
+    "corporate",
+    "night"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 47,
+     "y": 54,
+     "zone": "back-centre"
+    },
+    {
+     "id": "s2",
+     "x": 22,
+     "y": 55,
+     "zone": "back-left"
+    },
+    {
+     "id": "s3",
+     "x": 84,
+     "y": 80,
+     "zone": "front-right"
+    },
+    {
+     "id": "s4",
+     "x": 62,
+     "y": 60,
+     "zone": "back-centre"
+    },
+    {
+     "id": "s5",
+     "x": 35,
+     "y": 78,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s6",
+     "x": 60,
+     "y": 84,
+     "zone": "front-centre"
+    }
+   ]
+  },
+  {
+   "id": "old-temple",
+   "name": "Old temple",
+   "subtitle": "Rain-dark stone after closing",
+   "image": "/assets/old-temple.jpg",
+   "mood": "Rain-dark stone courtyard after closing.",
+   "tags": [
+    "outdoor",
+    "historic",
+    "rain",
+    "night"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 41,
+     "y": 81,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s2",
+     "x": 71,
+     "y": 84,
+     "zone": "front-right"
+    },
+    {
+     "id": "s3",
+     "x": 58,
+     "y": 72,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s4",
+     "x": 25,
+     "y": 86,
+     "zone": "front-left"
+    },
+    {
+     "id": "s5",
+     "x": 82,
+     "y": 76,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s6",
+     "x": 50,
+     "y": 88,
+     "zone": "front-centre"
+    }
+   ]
+  },
+  {
+   "id": "roadside-shop",
+   "name": "Roadside shop",
+   "subtitle": "A corner shop beside the evening traffic",
+   "image": "/assets/roadside-shop.jpg",
+   "mood": "A corner shop beside evening traffic.",
+   "tags": [
+    "outdoor",
+    "commercial",
+    "street",
+    "evening"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 28,
+     "y": 64,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s2",
+     "x": 69,
+     "y": 79,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s3",
+     "x": 83,
+     "y": 89,
+     "zone": "front-right"
+    },
+    {
+     "id": "s4",
+     "x": 48,
+     "y": 70,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s5",
+     "x": 40,
+     "y": 84,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s6",
+     "x": 58,
+     "y": 88,
+     "zone": "front-centre"
+    }
+   ]
+  },
+  {
+   "id": "it-workspace",
+   "name": "IT workspace",
+   "subtitle": "An empty office after the night shift",
+   "image": "/assets/it-workspace.jpg",
+   "mood": "An empty tech office after the night shift.",
+   "tags": [
+    "indoor",
+    "office",
+    "tech",
+    "night"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 29,
+     "y": 73,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s2",
+     "x": 49,
+     "y": 68,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s3",
+     "x": 72,
+     "y": 84,
+     "zone": "front-right"
+    },
+    {
+     "id": "s4",
+     "x": 62,
+     "y": 66,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s5",
+     "x": 38,
+     "y": 84,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s6",
+     "x": 84,
+     "y": 74,
+     "zone": "middle-right"
+    }
+   ]
+  },
+  {
+   "id": "harbour",
+   "name": "Harbour",
+   "subtitle": "The quay after the fishing boats return",
+   "image": "/assets/harbour.jpg",
+   "mood": "A quay after the fishing boats return.",
+   "tags": [
+    "outdoor",
+    "water",
+    "industrial",
+    "evening"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 58,
+     "y": 76,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s2",
+     "x": 25,
+     "y": 71,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s3",
+     "x": 82,
+     "y": 84,
+     "zone": "front-right"
+    },
+    {
+     "id": "s4",
+     "x": 42,
+     "y": 84,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s5",
+     "x": 70,
+     "y": 70,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s6",
+     "x": 12,
+     "y": 82,
+     "zone": "front-left"
+    }
+   ]
+  },
+  {
+   "id": "old-well",
+   "name": "Old well",
+   "subtitle": "A stone well behind an abandoned cottage",
+   "image": "/assets/old-well.jpg",
+   "mood": "A stone well behind an abandoned cottage.",
+   "tags": [
+    "outdoor",
+    "rural",
+    "isolated",
+    "dusk"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 48,
+     "y": 70,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s2",
+     "x": 72,
+     "y": 82,
+     "zone": "front-right"
+    },
+    {
+     "id": "s3",
+     "x": 34,
+     "y": 84,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s4",
+     "x": 20,
+     "y": 76,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s5",
+     "x": 60,
+     "y": 86,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s6",
+     "x": 86,
+     "y": 72,
+     "zone": "middle-right"
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "name": "Forest path",
+   "subtitle": "A wet trail beyond the last house",
+   "image": "/assets/forest.jpg",
+   "mood": "A wet trail beyond the last house.",
+   "tags": [
+    "outdoor",
+    "rural",
+    "isolated",
+    "dusk"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 41,
+     "y": 75,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s2",
+     "x": 67,
+     "y": 86,
+     "zone": "front-right"
+    },
+    {
+     "id": "s3",
+     "x": 56,
+     "y": 80,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s4",
+     "x": 25,
+     "y": 84,
+     "zone": "front-left"
+    },
+    {
+     "id": "s5",
+     "x": 80,
+     "y": 76,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s6",
+     "x": 48,
+     "y": 88,
+     "zone": "front-centre"
+    }
+   ]
+  },
+  {
+   "id": "house-backyard",
+   "name": "House backyard",
+   "subtitle": "The rear garden after rainfall",
+   "image": "/assets/house-backyard.jpg",
+   "mood": "A rear garden after rainfall.",
+   "tags": [
+    "outdoor",
+    "residential",
+    "rain",
+    "evening"
+   ],
+   "slots": [
+    {
+     "id": "s1",
+     "x": 23,
+     "y": 71,
+     "zone": "middle-left"
+    },
+    {
+     "id": "s2",
+     "x": 67,
+     "y": 79,
+     "zone": "middle-right"
+    },
+    {
+     "id": "s3",
+     "x": 82,
+     "y": 87,
+     "zone": "front-right"
+    },
+    {
+     "id": "s4",
+     "x": 45,
+     "y": 84,
+     "zone": "front-centre"
+    },
+    {
+     "id": "s5",
+     "x": 38,
+     "y": 76,
+     "zone": "middle-centre"
+    },
+    {
+     "id": "s6",
+     "x": 56,
+     "y": 88,
+     "zone": "front-centre"
+    }
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "laptop",
+   "name": "Laptop",
+   "category": "Digital",
+   "type": "laptop",
+   "behavior": "clue",
+   "sprite": "/assets/props/laptop.webp",
+   "width": 23,
+   "height": 25,
+   "role": "clue",
+   "tags": [
+    "digital",
+    "work",
+    "email",
+    "device"
+   ],
+   "hint": "A locked-or-open work laptop; good for emails, drafts and logs."
+  },
+  {
+   "id": "phone",
+   "name": "Phone",
+   "category": "Digital",
+   "type": "phone",
+   "behavior": "clue",
+   "sprite": "/assets/props/phone.webp",
+   "width": 10,
+   "height": 15,
+   "role": "clue",
+   "tags": [
+    "digital",
+    "messages",
+    "personal",
+    "device"
+   ],
+   "hint": "A mobile phone; good for messages, call logs and photos."
+  },
+  {
+   "id": "notebook",
+   "name": "Notebook",
+   "category": "Clues",
+   "type": "notebook",
+   "behavior": "clue",
+   "sprite": "/assets/props/notebook.webp",
+   "width": 14,
+   "height": 14,
+   "role": "clue",
+   "tags": [
+    "written",
+    "personal",
+    "notes"
+   ],
+   "hint": "A handwritten notebook; good for diary entries, names and codes."
+  },
+  {
+   "id": "safe",
+   "name": "Lockbox",
+   "category": "Clues",
+   "type": "safe",
+   "behavior": "clue",
+   "sprite": "/assets/props/safe.webp",
+   "width": 18,
+   "height": 23,
+   "role": "clue",
+   "tags": [
+    "container",
+    "valuables",
+    "secret"
+   ],
+   "hint": "A small lockbox; good for hidden valuables or documents."
+  },
+  {
+   "id": "folder",
+   "name": "Document folder",
+   "category": "Clues",
+   "type": "document",
+   "behavior": "clue",
+   "sprite": "/assets/props/folder.webp",
+   "width": 18,
+   "height": 15,
+   "role": "clue",
+   "tags": [
+    "document",
+    "paperwork",
+    "office"
+   ],
+   "hint": "A document folder; good for contracts, orders and reports."
+  },
+  {
+   "id": "lamp",
+   "name": "Desk lamp",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/lamp.webp",
+   "width": 12,
+   "height": 24,
+   "role": "decoration",
+   "tags": [
+    "furniture",
+    "set-dressing"
+   ],
+   "hint": "Desk lamp; set dressing only."
+  },
+  {
+   "id": "desk",
+   "name": "Writing desk",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/desk.webp",
+   "width": 38,
+   "height": 33,
+   "role": "decoration",
+   "tags": [
+    "furniture",
+    "set-dressing",
+    "large"
+   ],
+   "hint": "Large writing desk; set dressing only, takes a lot of space."
+  },
+  {
+   "id": "chair",
+   "name": "Chair",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/chair.webp",
+   "width": 19,
+   "height": 43,
+   "role": "decoration",
+   "tags": [
+    "furniture",
+    "set-dressing",
+    "large"
+   ],
+   "hint": "Chair; set dressing only."
+  },
+  {
+   "id": "cabinet",
+   "name": "Filing cabinet",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/cabinet.webp",
+   "width": 17,
+   "height": 52,
+   "role": "decoration",
+   "tags": [
+    "furniture",
+    "set-dressing",
+    "large"
+   ],
+   "hint": "Filing cabinet; set dressing only."
+  },
+  {
+   "id": "plant",
+   "name": "Potted plant",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/plant.webp",
+   "width": 13,
+   "height": 29,
+   "role": "decoration",
+   "tags": [
+    "furniture",
+    "set-dressing"
+   ],
+   "hint": "Potted plant; set dressing only."
+  },
+  {
+   "id": "key-ring",
+   "name": "Key ring",
+   "category": "Clues",
+   "type": "key",
+   "behavior": "clue",
+   "sprite": "/assets/props/key-ring.webp",
+   "width": 10,
+   "height": 11.3,
+   "role": "clue",
+   "tags": [
+    "personal",
+    "access",
+    "small"
+   ],
+   "hint": "A ring of keys; good for access, ownership or a missing key."
+  },
+  {
+   "id": "wallet",
+   "name": "Wallet",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/wallet.webp",
+   "width": 10,
+   "height": 11.3,
+   "role": "clue",
+   "tags": [
+    "personal",
+    "identity",
+    "money",
+    "small"
+   ],
+   "hint": "A wallet; good for identity cards, cash and receipts."
+  },
+  {
+   "id": "wristwatch",
+   "name": "Wristwatch",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/wristwatch.webp",
+   "width": 8,
+   "height": 14.2,
+   "role": "clue",
+   "tags": [
+    "personal",
+    "time",
+    "small"
+   ],
+   "hint": "A wristwatch; good for time of an incident."
+  },
+  {
+   "id": "broken-spectacles",
+   "name": "Broken spectacles",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/broken-spectacles.webp",
+   "width": 12,
+   "height": 14.7,
+   "role": "clue",
+   "tags": [
+    "personal",
+    "struggle",
+    "small"
+   ],
+   "hint": "Broken glasses; suggest a struggle or a fall."
+  },
+  {
+   "id": "sunglasses",
+   "name": "Sunglasses",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/sunglasses.webp",
+   "width": 12,
+   "height": 12.4,
+   "role": "clue",
+   "tags": [
+    "personal",
+    "disguise",
+    "small"
+   ],
+   "hint": "Sunglasses; suggest a visitor or disguise."
+  },
+  {
+   "id": "handbag",
+   "name": "Handbag",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/handbag.webp",
+   "width": 15,
+   "height": 32.7,
+   "role": "clue",
+   "tags": [
+    "personal",
+    "container",
+    "belongings"
+   ],
+   "hint": "A handbag; good for belongings left behind."
+  },
+  {
+   "id": "briefcase",
+   "name": "Leather briefcase",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/briefcase.webp",
+   "width": 19,
+   "height": 23.3,
+   "role": "clue",
+   "tags": [
+    "work",
+    "container",
+    "documents"
+   ],
+   "hint": "A leather briefcase; good for business documents."
+  },
+  {
+   "id": "id-badge",
+   "name": "Visitor ID badge",
+   "category": "Clues",
+   "type": "key",
+   "behavior": "clue",
+   "sprite": "/assets/props/id-badge.webp",
+   "width": 8,
+   "height": 11.6,
+   "role": "clue",
+   "tags": [
+    "identity",
+    "access",
+    "work"
+   ],
+   "hint": "A visitor ID badge; good for who entered and when."
+  },
+  {
+   "id": "glove",
+   "name": "Single glove",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/glove.webp",
+   "width": 10,
+   "height": 14.9,
+   "role": "clue",
+   "tags": [
+    "personal",
+    "trace",
+    "clothing"
+   ],
+   "hint": "A single glove; suggests a person who left in a hurry."
+  },
+  {
+   "id": "baseball-cap",
+   "name": "Baseball cap",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/baseball-cap.png",
+   "width": 12,
+   "height": 14.2,
+   "role": "clue",
+   "tags": [
+    "clothing",
+    "identity",
+    "outdoor"
+   ],
+   "hint": "A worn cap; can identify or place a person."
+  },
+  {
+   "id": "coffee-mug",
+   "name": "Stained coffee mug",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/coffee-mug.webp",
+   "width": 7,
+   "height": 12.9,
+   "role": "clue",
+   "tags": [
+    "everyday",
+    "trace",
+    "small"
+   ],
+   "hint": "A stained mug; suggests someone was recently present."
+  },
+  {
+   "id": "drinking-glass",
+   "name": "Drinking glass",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/drinking-glass.webp",
+   "width": 6,
+   "height": 15.8,
+   "role": "clue",
+   "tags": [
+    "everyday",
+    "trace",
+    "small"
+   ],
+   "hint": "A drinking glass; suggests a drink, a visitor or a trace."
+  },
+  {
+   "id": "water-bottle",
+   "name": "Water bottle",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/water-bottle.webp",
+   "width": 6,
+   "height": 24,
+   "role": "clue",
+   "tags": [
+    "everyday",
+    "trace",
+    "small"
+   ],
+   "hint": "A water bottle; suggests a recent visitor."
+  },
+  {
+   "id": "bottle-cap",
+   "name": "Bottle cap",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/bottle-cap.webp",
+   "width": 3,
+   "height": 4.3,
+   "role": "clue",
+   "tags": [
+    "everyday",
+    "trace",
+    "tiny"
+   ],
+   "hint": "A bottle cap; a tiny incidental trace."
+  },
+  {
+   "id": "thermos",
+   "name": "Thermos",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/thermos.webp",
+   "width": 6,
+   "height": 23.3,
+   "role": "clue",
+   "tags": [
+    "everyday",
+    "work",
+    "small"
+   ],
+   "hint": "A thermos; suggests a routine or a night shift."
+  },
+  {
+   "id": "flashlight",
+   "name": "Flashlight",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/flashlight.webp",
+   "width": 12,
+   "height": 12.7,
+   "role": "clue",
+   "tags": [
+    "tool",
+    "night",
+    "outdoor"
+   ],
+   "hint": "A flashlight; suggests someone moving in the dark."
+  },
+  {
+   "id": "umbrella",
+   "name": "Folded umbrella",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/umbrella.png",
+   "width": 22,
+   "height": 26.1,
+   "role": "decoration",
+   "tags": [
+    "clothing",
+    "weather",
+    "outdoor"
+   ],
+   "hint": "A folded umbrella; suggests rain and a recent arrival."
+  },
+  {
+   "id": "tissue-box",
+   "name": "Tissue box",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/tissue-box.webp",
+   "width": 12,
+   "height": 17.9,
+   "role": "decoration",
+   "tags": [
+    "furniture",
+    "set-dressing",
+    "small"
+   ],
+   "hint": "Tissue box; set dressing only."
+  },
+  {
+   "id": "crumpled-note",
+   "name": "Crumpled note",
+   "category": "Clues",
+   "type": "document",
+   "behavior": "clue",
+   "sprite": "/assets/props/crumpled-note.webp",
+   "width": 10,
+   "height": 11,
+   "role": "clue",
+   "tags": [
+    "written",
+    "message",
+    "threat"
+   ],
+   "hint": "A crumpled note; good for messages, threats and instructions."
+  },
+  {
+   "id": "open-envelope",
+   "name": "Open envelope and letter",
+   "category": "Clues",
+   "type": "document",
+   "behavior": "clue",
+   "sprite": "/assets/props/open-envelope.webp",
+   "width": 12,
+   "height": 13.7,
+   "role": "clue",
+   "tags": [
+    "written",
+    "message",
+    "mail"
+   ],
+   "hint": "An opened envelope and letter; good for letters and demands."
+  },
+  {
+   "id": "newspaper",
+   "name": "Newspaper",
+   "category": "Clues",
+   "type": "document",
+   "behavior": "clue",
+   "sprite": "/assets/props/newspaper.webp",
+   "width": 19,
+   "height": 19.7,
+   "role": "clue",
+   "tags": [
+    "written",
+    "date",
+    "public"
+   ],
+   "hint": "A newspaper; good for dates and public events."
+  },
+  {
+   "id": "receipt",
+   "name": "Store receipt",
+   "category": "Clues",
+   "type": "document",
+   "behavior": "clue",
+   "sprite": "/assets/props/receipt.webp",
+   "width": 7,
+   "height": 10,
+   "role": "clue",
+   "tags": [
+    "written",
+    "alibi",
+    "purchase",
+    "time"
+   ],
+   "hint": "A store receipt; good for alibis, times and purchases."
+  },
+  {
+   "id": "scattered-papers",
+   "name": "Scattered papers",
+   "category": "Clues",
+   "type": "document",
+   "behavior": "clue",
+   "sprite": "/assets/props/scattered-papers.webp",
+   "width": 18,
+   "height": 18.5,
+   "role": "clue",
+   "tags": [
+    "document",
+    "paperwork",
+    "struggle"
+   ],
+   "hint": "Scattered papers; suggest a search or a struggle."
+  },
+  {
+   "id": "torn-photograph",
+   "name": "Torn photograph",
+   "category": "Clues",
+   "type": "photo",
+   "behavior": "clue",
+   "sprite": "/assets/props/torn-photograph.webp",
+   "width": 10,
+   "height": 10.3,
+   "role": "clue",
+   "tags": [
+    "photo",
+    "relationship",
+    "motive"
+   ],
+   "hint": "A torn photograph; good for relationships and motive."
+  },
+  {
+   "id": "pen",
+   "name": "Pen",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/pen.webp",
+   "width": 9,
+   "height": 6.5,
+   "role": "clue",
+   "tags": [
+    "written",
+    "everyday",
+    "small"
+   ],
+   "hint": "A pen; a small personal trace."
+  },
+  {
+   "id": "usb-drive",
+   "name": "USB drive",
+   "category": "Digital",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/usb-drive.webp",
+   "width": 6,
+   "height": 5.5,
+   "role": "clue",
+   "tags": [
+    "digital",
+    "data",
+    "small"
+   ],
+   "hint": "A USB drive; good for copied or deleted data."
+  },
+  {
+   "id": "handgun",
+   "name": "Handgun (inert prop)",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/handgun.png",
+   "width": 12,
+   "height": 14.2,
+   "role": "clue",
+   "tags": [
+    "weapon",
+    "firearm",
+    "violence"
+   ],
+   "hint": "An inert handgun prop; the weapon in a shooting."
+  },
+  {
+   "id": "spent-casing",
+   "name": "Spent cartridge casing",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/spent-casing.webp",
+   "width": 3,
+   "height": 3.4,
+   "role": "clue",
+   "tags": [
+    "weapon",
+    "firearm",
+    "trace",
+    "tiny"
+   ],
+   "hint": "A spent cartridge casing; links to a firearm."
+  },
+  {
+   "id": "broken-glass",
+   "name": "Broken glass cluster",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/broken-glass.webp",
+   "width": 14,
+   "height": 15.6,
+   "role": "clue",
+   "tags": [
+    "trace",
+    "break-in",
+    "struggle"
+   ],
+   "hint": "Broken glass; suggests a break-in or a struggle."
+  },
+  {
+   "id": "mud-trail",
+   "name": "Mud trail",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/mud-trail.webp",
+   "width": 22,
+   "height": 23.4,
+   "role": "clue",
+   "tags": [
+    "trace",
+    "outdoor",
+    "footprints"
+   ],
+   "hint": "A mud trail; shows the route someone took."
+  },
+  {
+   "id": "overturned-wastebasket",
+   "name": "Overturned wastebasket",
+   "category": "Furniture",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/overturned-wastebasket.webp",
+   "width": 18,
+   "height": 20.5,
+   "role": "decoration",
+   "tags": [
+    "furniture",
+    "struggle",
+    "set-dressing"
+   ],
+   "hint": "An overturned wastebasket; suggests a hurried search."
+  },
+  {
+   "id": "evidence-marker",
+   "name": "Evidence marker 7",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/evidence-marker.webp",
+   "width": 7,
+   "height": 11.9,
+   "role": "decoration",
+   "tags": [
+    "forensic",
+    "set-dressing"
+   ],
+   "hint": "Evidence marker; set dressing only."
+  },
+  {
+   "id": "evidence-bag",
+   "name": "Labeled evidence bag",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/evidence-bag.webp",
+   "width": 12,
+   "height": 14.9,
+   "role": "clue",
+   "tags": [
+    "forensic",
+    "container"
+   ],
+   "hint": "A labeled evidence bag; good for collected items."
+  },
+  {
+   "id": "fingerprint-brush",
+   "name": "Fingerprint brush",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/fingerprint-brush.webp",
+   "width": 11,
+   "height": 9.3,
+   "role": "decoration",
+   "tags": [
+    "forensic",
+    "set-dressing"
+   ],
+   "hint": "Fingerprint brush; set dressing only."
+  },
+  {
+   "id": "measuring-ruler",
+   "name": "Measuring ruler",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/measuring-ruler.webp",
+   "width": 12,
+   "height": 9.4,
+   "role": "decoration",
+   "tags": [
+    "forensic",
+    "set-dressing"
+   ],
+   "hint": "Measuring ruler; set dressing only."
+  },
+  {
+   "id": "cassette-recorder",
+   "name": "Cassette recorder",
+   "category": "Digital",
+   "type": "audio",
+   "behavior": "clue",
+   "sprite": "/assets/props/cassette-recorder.png",
+   "width": 13,
+   "height": 23.1,
+   "role": "clue",
+   "tags": [
+    "audio",
+    "recording",
+    "statement"
+   ],
+   "hint": "A cassette recorder; good for recorded statements and memos."
+  },
+  {
+   "id": "access-lanyard",
+   "name": "Access-card lanyard",
+   "category": "Clues",
+   "type": "key",
+   "behavior": "clue",
+   "sprite": "/assets/props/access-lanyard.png",
+   "width": 11,
+   "height": 19.6,
+   "role": "clue",
+   "tags": [
+    "identity",
+    "access",
+    "work"
+   ],
+   "hint": "An access-card lanyard; good for who was in the building."
+  },
+  {
+   "id": "motel-key",
+   "name": "Motel key",
+   "category": "Clues",
+   "type": "key",
+   "behavior": "clue",
+   "sprite": "/assets/props/motel-key.png",
+   "width": 8,
+   "height": 14.2,
+   "role": "clue",
+   "tags": [
+    "access",
+    "location",
+    "travel"
+   ],
+   "hint": "A motel key; links the case to an off-site room."
+  },
+  {
+   "id": "film-camera",
+   "name": "35mm film camera",
+   "category": "Clues",
+   "type": "photo",
+   "behavior": "clue",
+   "sprite": "/assets/props/film-camera.png",
+   "width": 12,
+   "height": 21.3,
+   "role": "clue",
+   "tags": [
+    "photo",
+    "surveillance",
+    "device"
+   ],
+   "hint": "A 35mm film camera; good for photographic evidence."
+  },
+  {
+   "id": "transit-map",
+   "name": "Folded transit map",
+   "category": "Clues",
+   "type": "document",
+   "behavior": "clue",
+   "sprite": "/assets/props/transit-map.png",
+   "width": 13,
+   "height": 23.1,
+   "role": "clue",
+   "tags": [
+    "written",
+    "route",
+    "travel"
+   ],
+   "hint": "A folded transit map; good for routes and destinations."
+  },
+  {
+   "id": "film-canister",
+   "name": "Film canister",
+   "category": "Clues",
+   "type": "photo",
+   "behavior": "clue",
+   "sprite": "/assets/props/film-canister.png",
+   "width": 6,
+   "height": 10.7,
+   "role": "clue",
+   "tags": [
+    "photo",
+    "surveillance",
+    "small"
+   ],
+   "hint": "A film canister; undeveloped photographic evidence."
+  },
+  {
+   "id": "padlock-chain",
+   "name": "Padlock and chain",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/padlock-chain.png",
+   "width": 11,
+   "height": 19.6,
+   "role": "clue",
+   "tags": [
+    "break-in",
+    "access",
+    "tool"
+   ],
+   "hint": "A padlock and chain; good for forced entry or a locked-up place."
+  },
+  {
+   "id": "evidence-tape",
+   "name": "Evidence tape roll",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "decoration",
+   "sprite": "/assets/props/evidence-tape.png",
+   "width": 11,
+   "height": 19.6,
+   "role": "decoration",
+   "tags": [
+    "forensic",
+    "set-dressing"
+   ],
+   "hint": "Evidence tape roll; set dressing only."
+  },
+  {
+   "id": "knife",
+   "name": "Stained knife",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/knife.png",
+   "width": 13,
+   "height": 11.6,
+   "role": "clue",
+   "tags": [
+    "weapon",
+    "blade",
+    "violence"
+   ],
+   "hint": "A stained knife; the weapon in a stabbing."
+  },
+  {
+   "id": "blood-smear",
+   "name": "Dried blood smear",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/blood-smear.png",
+   "width": 16,
+   "height": 9.5,
+   "role": "clue",
+   "tags": [
+    "trace",
+    "violence",
+    "biological"
+   ],
+   "hint": "A dried stain; suggests injury and direction of travel."
+  },
+  {
+   "id": "torn-fabric",
+   "name": "Torn sleeve fabric",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/torn-fabric.png",
+   "width": 12,
+   "height": 14.2,
+   "role": "clue",
+   "tags": [
+    "trace",
+    "clothing",
+    "struggle"
+   ],
+   "hint": "A torn sleeve fabric; links a person to the scene."
+  },
+  {
+   "id": "frayed-rope",
+   "name": "Frayed rope",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/frayed-rope.png",
+   "width": 15,
+   "height": 17.8,
+   "role": "clue",
+   "tags": [
+    "trace",
+    "tool",
+    "violence"
+   ],
+   "hint": "A frayed rope; suggests a restraint or a cut line."
+  },
+  {
+   "id": "crowbar",
+   "name": "Worn crowbar",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/crowbar.png",
+   "width": 15,
+   "height": 17.8,
+   "role": "clue",
+   "tags": [
+    "tool",
+    "break-in",
+    "weapon"
+   ],
+   "hint": "A worn crowbar; forced entry or a blunt weapon."
+  },
+  {
+   "id": "stained-cloth",
+   "name": "Stained cloth",
+   "category": "Clues",
+   "type": "prop",
+   "behavior": "clue",
+   "sprite": "/assets/props/stained-cloth.png",
+   "width": 12,
+   "height": 14.2,
+   "role": "clue",
+   "tags": [
+    "trace",
+    "cleanup",
+    "biological"
+   ],
+   "hint": "A stained cloth; suggests a clean-up."
+  },
+  {
+   "id": "camera",
+   "name": "CCTV record",
+   "category": "Digital",
+   "type": "camera",
+   "behavior": "clue",
+   "sprite": "",
+   "width": 12,
+   "height": 13,
+   "role": "clue",
+   "tags": [
+    "digital",
+    "surveillance",
+    "footage"
+   ],
+   "hint": "A CCTV record; good for who was where and when."
+  },
+  {
+   "id": "audio",
+   "name": "Voice recording",
+   "category": "Digital",
+   "type": "audio",
+   "behavior": "clue",
+   "sprite": "",
+   "width": 12,
+   "height": 13,
+   "role": "clue",
+   "tags": [
+    "digital",
+    "audio",
+    "recording"
+   ],
+   "hint": "A voice recording; good for statements and threats."
+  },
+  {
+   "id": "photo",
+   "name": "Photograph",
+   "category": "Clues",
+   "type": "photo",
+   "behavior": "clue",
+   "sprite": "",
+   "width": 12,
+   "height": 13,
+   "role": "clue",
+   "tags": [
+    "photo",
+    "relationship"
+   ],
+   "hint": "A photograph; good for relationships and identity."
+  },
+  {
+   "id": "key",
+   "name": "Keycard",
+   "category": "Clues",
+   "type": "key",
+   "behavior": "clue",
+   "sprite": "",
+   "width": 12,
+   "height": 13,
+   "role": "clue",
+   "tags": [
+    "access",
+    "identity"
+   ],
+   "hint": "A keycard; good for access logs."
+  }
+ ]
+}

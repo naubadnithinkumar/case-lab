@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {assets,makeObject,cloneObject,reorderLayers,allEvidence,behaviorOf,caseIssues,starterFurniture,transformOf,scenePresets,makePresetScene,upgradeReplacedProps} from '../src/scene-model.ts';
+import {assets,makeObject,cloneObject,reorderLayers,allEvidence,behaviorOf,caseIssues,starterFurniture,transformOf,scenePresets,makePresetScene,upgradeReplacedProps,deductionOutcome} from '../src/scene-model.ts';
 const laptop=()=>makeObject(assets.find(a=>a.id==='laptop'),50,50);
 const makeCase=(objects)=>({id:'test',title:'Test case',description:'',location:'',difficulty:'Easy',duration:'5 min',published:false,solution:'s',answer:'',suspects:[{id:'s',name:'Suspect',role:'',statement:''}],scenes:[{id:'room',name:'Room',subtitle:'',image:'',objects},{id:'next',name:'Next room',subtitle:'',image:'',objects:[]}],requiredProof:[]});
 test('backward-compatible legacy objects default to evidence',()=>{let o=laptop();delete o.behavior;delete o.width;assert.equal(behaviorOf(o),'clue');assert.equal(transformOf(o).width,15);assert.equal(allEvidence(makeCase([o])).length,1)});
@@ -32,4 +32,14 @@ test('saved scenes upgrade replaced sprites and retain custom size adjustments',
  assert.ok(upgraded.scenes[0].objects[0].height>20,'new image proportions are applied');
  assert.equal(upgraded.scenes[0].objects[1].sprite,'/assets/props/shoeprint.webp','old clue remains visible in existing cases');
  assert.equal(cap.sprite,'/assets/props/baseball-cap.webp','saved data is not mutated in place');
+});
+test('final report: red herrings make an otherwise correct deduction fail',()=>{
+ const a=laptop(),b=laptop(),decoy=laptop();
+ const c={...makeCase([a,b,decoy]),requiredProof:[a.evidence.id,b.evidence.id],redHerrings:[decoy.evidence.id]};
+ const proof=[a.evidence.id,b.evidence.id];
+ assert.equal(deductionOutcome(c,'s',proof),'correct');
+ assert.equal(deductionOutcome(c,'s',[...proof,decoy.evidence.id]),'misleading');
+ assert.equal(deductionOutcome(c,'s',[a.evidence.id]),'wrong');
+ assert.equal(deductionOutcome(c,'other',proof),'wrong');
+ assert.equal(deductionOutcome({...c,redHerrings:undefined},'s',[...proof,decoy.evidence.id]),'correct','older cases are unaffected');
 });

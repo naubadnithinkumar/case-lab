@@ -3,7 +3,7 @@ export type Evidence={id:string;title:string;detail:string;category:string;time:
 export type Behavior='clue'|'decoration'|'exit';
 export type SceneObject={id:string;type:ObjectType;name:string;x:number;y:number;description:string;locked:boolean;password:string;evidence:Evidence;requires?:string;behavior?:Behavior;sprite?:string;width?:number;height?:number;rotation?:number;opacity?:number;flipX?:boolean;hidden?:boolean;editorLocked?:boolean;destination?:string};
 export type Scene={id:string;name:string;subtitle:string;image:string;objects:SceneObject[];brightness?:number;tint?:'natural'|'cool'|'warm'|'noir';vignette?:number};
-export type Case={id:string;title:string;description:string;location:string;difficulty:string;duration:string;scenes:Scene[];suspects:{id:string;name:string;role:string;statement:string}[];solution:string;answer:string;published:boolean;requiredProof?:string[]};
+export type Case={id:string;title:string;description:string;location:string;difficulty:string;duration:string;scenes:Scene[];suspects:{id:string;name:string;role:string;statement:string;motive?:string}[];solution:string;answer:string;published:boolean;requiredProof?:string[];redHerrings?:string[];version?:number;mine?:boolean;system?:boolean;ownerName?:string};
 export type Asset={id:string;name:string;category:'Digital'|'Clues'|'Furniture'|'Navigation';type:ObjectType;behavior:Behavior;sprite?:string;width:number;height:number};
 const prop=(id:string,name:string,category:Asset['category'],type:ObjectType,behavior:Behavior,width:number,height:number,format='webp'):Asset=>({id,name,category,type,behavior,sprite:'/assets/props/'+id+'.'+format,width,height});
 // Scene dimensions are percentages of a 16:9 canvas, not square pixels.
@@ -96,6 +96,14 @@ export const backgrounds=[
 export const behaviorOf=(o:SceneObject):Behavior=>o.behavior||'clue';
 export const isClue=(o:SceneObject)=>behaviorOf(o)==='clue'&&!o.hidden;
 export const allEvidence=(c:Case)=>c.scenes.flatMap(s=>s.objects.filter(isClue).map(o=>o.evidence));
+// Outcome of the player's final report. 'misleading' = right suspect and enough proof, but a red-herring clue was cited.
+export function deductionOutcome(c:Case,suspectId:string,proof:string[]):'correct'|'wrong'|'misleading'{
+ const available=new Set(allEvidence(c).map(e=>e.id));
+ const required=(c.requiredProof||[]).filter(id=>available.has(id));
+ const supported=required.length?required.every(id=>proof.includes(id)):proof.length>=Math.min(2,available.size);
+ if(suspectId!==c.solution||!supported)return 'wrong';
+ return (c.redHerrings||[]).some(id=>proof.includes(id))?'misleading':'correct';
+}
 export const clamp=(n:number,min:number,max:number)=>Math.max(min,Math.min(max,n));
 export const uid=()=>Math.random().toString(36).slice(2,9);
 export const transformOf=(o:SceneObject)=>({width:o.width??15,height:o.height??13,rotation:o.rotation??0,opacity:o.opacity??100});

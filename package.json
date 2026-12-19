@@ -6,10 +6,15 @@
     "scripts": {
         "dev": "vite --host 0.0.0.0",
         "build": "vite build",
-        "test": "node --test tests/*.test.mjs"
+        "test": "node --test tests/*.test.mjs",
+        "catalog:export": "node scripts/export-catalog.mjs",
+        "dev:server": "cd server && .venv/bin/uvicorn app.main:app --reload --port 8000",
+        "test:server": "cd server && .venv/bin/python -m pytest -q"
     },
     "dependencies": {
+        "firebase": "^13.5.1",
         "lucide-react": "^0.468.0",
+        "mongodb": "^7.10.1",
         "react": "^19.0.0",
         "react-dom": "^19.0.0"
     },
